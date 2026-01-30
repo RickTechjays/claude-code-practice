@@ -6,11 +6,9 @@ This document describes API endpoints exposed by ClaudeCodeProject (if applicabl
 
 ## Endpoints
 
-<!-- Document API endpoints here -->
-
 | Method | Path | Description |
 |--------|------|-------------|
-| | | |
+| GET | `/health` | Health check - returns status, version, timestamp |
 
 ## Authentication
 

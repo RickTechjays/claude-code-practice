@@ -6,7 +6,7 @@ This document serves as an index of all features in ClaudeCodeProject.
 
 | Feature | Status | Documentation |
 |---------|--------|---------------|
-| | | |
+| Health API | Complete | [health-api.md](health-api.md) |
 
 ## Adding New Features
 
